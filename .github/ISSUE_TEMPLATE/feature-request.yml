@@ -1,0 +1,20 @@
+name: Feature request
+description: Propose an improvement to the template or agent workflow.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What should improve?
+      description: Describe the need in plain language.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should engineers be able to do when this is done?
+    validations:
+      required: true
